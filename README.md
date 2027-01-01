@@ -17,7 +17,7 @@ Perlu diketahui bahwa hasil pengundian bersifat acak. Data keluaran sebelumnya t
 
 # Cek Result Togel Hari Ini
 
-![Cek Result Togel Hari Ini - Data Pengeluaran dan Angka Keluaran Resmi Terupdate](a_vibrant_promotional_banner_for_lottery_result_in.png)
+![Cek Result Togel Hari Ini - Data Pengeluaran dan Angka Keluaran Resmi Terupdate](https://veldrive.com/npbgHtHp/GG/Lottery-Results.png)
 
 **Data Pengeluaran & Angka Keluaran Resmi Terupdate**
 
